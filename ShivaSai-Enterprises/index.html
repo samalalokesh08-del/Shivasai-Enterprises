@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shiva Sai Enterprises — Innovative Packaging Unit specializing in Aluminium Foils, Printed Seals, Plain Seals, and Inner Chocolate Wraps." />
+  <title>Shiva Sai Enterprises | Innovative Packaging Unit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Glass Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand" aria-label="Shiva Sai Enterprises Home">
+        <span class="brand-mark" aria-hidden="true">SSE</span>
+        <span class="brand-text">
+          <strong>Shiva Sai Enterprises</strong>
+          <small>Innovative Packaging Unit</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#showcase">3D Showcase</a>
+        <a href="#manufacturing">Manufacturing</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#cart">Cart</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-pill" id="openCartDrawerBtn" aria-label="Open Quotation Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="navCartCount">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / CINEMATIC HERO -->
+    <section id="home" class="hero">
+      <div class="hero-canvas-wrap" aria-hidden="true">
+        <canvas id="heroCanvas"></canvas>
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Innovative Packaging Unit</p>
+        <h1 class="hero-title reveal">
+          Precision Foil &amp; Seal<br />
+          <span class="silver-gradient">Packaging Engineered.</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Shiva Sai Enterprises delivers dedicated manufacturing for Aluminium Foils, Printed Seals,
+          Plain Seals, and Inner Chocolate Wraps with industrial precision.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#products" class="btn btn-primary">Explore Products</a>
+          <a href="#showcase" class="btn btn-secondary">Interactive 3D View</a>
+          <a href="https://wa.me/919010225000" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            WhatsApp Enquiry
+          </a>
+        </div>
+
+        <div class="hero-highlights reveal">
+          <div class="highlight-item">
+            <span class="highlight-label">Category 01</span>
+            <strong>Aluminium Foils</strong>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Category 02</span>
+            <strong>Printed Seals</strong>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Category 03</span>
+            <strong>Plain Seals</strong>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Category 04</span>
+            <strong>Inner Chocolate Wraps</strong>
+          </div>
+        </div>
+      </div>
+
+      <a href="#products" class="scroll-cue" aria-label="Scroll to Products">
+        <span>Scroll</span>
+        <i class="scroll-line"></i>
+      </a>
+    </section>
+
+    <!-- 2. PRODUCTS -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Product Range</p>
+          <h2>Focused Packaging Solutions</h2>
+          <p class="section-desc">
+            Select from our four specialized packaging categories and add items directly to your quotation cart.
+            All orders are quoted based on your exact requirements.
+          </p>
+        </div>
+
+        <div class="category-tabs reveal" role="tablist" aria-label="Product Categories">
+          <button type="button" class="tab-btn active" data-category="all">All Categories</button>
+          <button type="button" class="tab-btn" data-category="aluminium-foils">Aluminium Foils</button>
+          <button type="button" class="tab-btn" data-category="printed-seals">Printed Seals</button>
+          <button type="button" class="tab-btn" data-category="plain-seals">Plain Seals</button>
+          <button type="button" class="tab-btn" data-category="chocolate-wraps">Inner Chocolate Wraps</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Category A: Aluminium Foils -->
+          <article class="product-card reveal" data-category="aluminium-foils">
+            <div class="product-media">
+              <img
+                src="assets/images/purewrap-foil-pack.jpg"
+                alt="PureWrap Aluminium Foil Packaging — 72-metre foil pack"
+                loading="lazy"
+                data-fallback-label="purewrap-foil-pack.jpg"
+              />
+              <span class="category-tag">Aluminium Foils</span>
+            </div>
+            <div class="product-body">
+              <h3>PureWrap Aluminium Foil (72-Metre Pack)</h3>
+              <p>PureWrap aluminium foil packaging exemplified by the 72-metre foil pack for reliable wrapping and protection.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-purewrap-72m">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-purewrap-72m" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="purewrap-foil-72m"
+                  data-name="PureWrap Aluminium Foil (72-Metre Pack)"
+                  data-category="Aluminium Foils"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="aluminium-foils">
+            <div class="product-media">
+              <img
+                src="assets/images/foil-processing-machine.jpg"
+                alt="Aluminium Foil Products"
+                loading="lazy"
+                data-fallback-label="foil-processing-machine.jpg"
+              />
+              <span class="category-tag">Aluminium Foils</span>
+            </div>
+            <div class="product-body">
+              <h3>Aluminium Foil Products</h3>
+              <p>Industrial and packaging-grade aluminium foil products processed in-house for consistent roll quality.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-alu-foil">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-alu-foil" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="aluminium-foil-products"
+                  data-name="Aluminium Foil Products"
+                  data-category="Aluminium Foils"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category B: Printed Seals -->
+          <article class="product-card reveal" data-category="printed-seals">
+            <div class="product-media">
+              <img
+                src="assets/images/printed-round-seal.jpg"
+                alt="Printed Circular Seals"
+                loading="lazy"
+                data-fallback-label="printed-round-seal.jpg"
+              />
+              <span class="category-tag">Printed Seals</span>
+            </div>
+            <div class="product-body">
+              <h3>Printed Circular Seals</h3>
+              <p>Precision-cut printed circular seals designed for clean application and clear brand presentation.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-printed-round">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-printed-round" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="printed-circular-seals"
+                  data-name="Printed Circular Seals"
+                  data-category="Printed Seals"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="printed-seals">
+            <div class="product-media">
+              <img
+                src="assets/images/seal-cutting-machine.jpg"
+                alt="Custom Printed Packaging Seals"
+                loading="lazy"
+                data-fallback-label="seal-cutting-machine.jpg"
+              />
+              <span class="category-tag">Printed Seals</span>
+            </div>
+            <div class="product-body">
+              <h3>Custom Printed Packaging Seals</h3>
+              <p>Custom printed packaging seals tailored to your artwork and sealing requirements.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-custom-printed">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-custom-printed" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="custom-printed-seals"
+                  data-name="Custom Printed Packaging Seals"
+                  data-category="Printed Seals"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category C: Plain Seals -->
+          <article class="product-card reveal" data-category="plain-seals">
+            <div class="product-media">
+              <img
+                src="assets/images/plain-round-seal.jpg"
+                alt="Plain Circular Seals"
+                loading="lazy"
+                data-fallback-label="plain-round-seal.jpg"
+              />
+              <span class="category-tag">Plain Seals</span>
+            </div>
+            <div class="product-body">
+              <h3>Plain Circular Seals</h3>
+              <p>Clean, unprinted circular seals manufactured with uniform metallic finish and accurate cutting.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-plain-round">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-plain-round" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="plain-circular-seals"
+                  data-name="Plain Circular Seals"
+                  data-category="Plain Seals"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="plain-seals">
+            <div class="product-media">
+              <img
+                src="assets/images/seal-release-liner.jpg"
+                alt="Seal Release Liner"
+                loading="lazy"
+                data-fallback-label="seal-release-liner.jpg"
+              />
+              <span class="category-tag">Plain Seals</span>
+            </div>
+            <div class="product-body">
+              <h3>Seal Release Liner</h3>
+              <p>Dedicated seal release liner engineered for smooth separation and dependable seal handling.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-release-liner">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-release-liner" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="seal-release-liner"
+                  data-name="Seal Release Liner"
+                  data-category="Plain Seals"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category D: Inner Chocolate Wraps -->
+          <article class="product-card reveal" data-category="chocolate-wraps">
+            <div class="product-media">
+              <img
+                src="assets/images/material-roll-machine.jpg"
+                alt="Inner Chocolate Wraps"
+                loading="lazy"
+                data-fallback-label="material-roll-machine.jpg"
+              />
+              <span class="category-tag">Inner Chocolate Wraps</span>
+            </div>
+            <div class="product-body">
+              <h3>Inner Chocolate Wraps</h3>
+              <p>Protective inner packaging wraps crafted specifically for chocolate products.</p>
+              <div class="product-meta">
+                <span class="price-tag">Price: Quotation Required</span>
+              </div>
+              <div class="product-controls">
+                <label class="sr-only" for="qty-choco-wrap">Quantity</label>
+                <div class="qty-stepper">
+                  <button type="button" class="qty-dec" aria-label="Decrease quantity">&minus;</button>
+                  <input type="number" id="qty-choco-wrap" class="qty-input" value="1" min="1" />
+                  <button type="button" class="qty-inc" aria-label="Increase quantity">+</button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm add-to-cart-btn"
+                  data-id="inner-chocolate-wraps"
+                  data-name="Inner Chocolate Wraps"
+                  data-category="Inner Chocolate Wraps"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE 3D PRODUCT SHOWCASE -->
+    <section id="showcase" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Immersive 3D Experience</p>
+          <h2>Interactive Product Showcase</h2>
+          <p class="section-desc">
+            Inspect each packaging category in real-time 3D. Drag to rotate, toggle auto-rotation, or add the displayed product directly to your quotation cart.
+          </p>
+        </div>
+
+        <div class="showcase-grid reveal">
+          <div class="showcase-stage">
+            <canvas id="showcaseCanvas"></canvas>
+            <div class="stage-hud">
+              <span class="hud-hint">Drag to Rotate &bull; Scroll / Buttons to Zoom</span>
+              <div class="hud-controls">
+                <button type="button" class="hud-btn" id="zoomInBtn" aria-label="Zoom In">+</button>
+                <button type="button" class="hud-btn" id="zoomOutBtn" aria-label="Zoom Out">&minus;</button>
+                <button type="button" class="hud-btn active" id="autoRotateBtn">Auto-Rotate</button>
+                <button type="button" class="hud-btn" id="resetViewBtn">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-panel">
+            <div class="showcase-selector" role="tablist" aria-label="3D Product Models">
+              <button type="button" class="model-btn active" data-model="foil">
+                <span class="model-num">01</span>
+                <span>Aluminium Foil Roll</span>
+              </button>
+              <button type="button" class="model-btn" data-model="printedSeal">
+                <span class="model-num">02</span>
+                <span>Printed Circular Seal</span>
+              </button>
+              <button type="button" class="model-btn" data-model="plainSeal">
+                <span class="model-num">03</span>
+                <span>Plain Seal &amp; Liner</span>
+              </button>
+              <button type="button" class="model-btn" data-model="chocolateWrap">
+                <span class="model-num">04</span>
+                <span>Inner Chocolate Wrap</span>
+              </button>
+            </div>
+
+            <div class="showcase-info" id="showcaseInfo">
+              <span class="category-tag" id="showcaseCategory">Aluminium Foils</span>
+              <h3 id="showcaseTitle">PureWrap Aluminium Foil Roll</h3>
+              <p id="showcaseDesc">
+                Metallic aluminium foil roll visualization inspired by PureWrap packaging (including the 72-metre foil pack example).
+              </p>
+              <div class="showcase-price">Price: Quotation Required</div>
+              <div class="showcase-actions">
+                <button type="button" class="btn btn-primary" id="showcaseAddToCart">Add to Quotation Cart</button>
+                <a href="#calculator" class="btn btn-secondary">Estimate Material Area</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MANUFACTURING GALLERY -->
+    <section id="manufacturing" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Manufacturing Facilities</p>
+          <h2>Inside Our Packaging Unit</h2>
+          <p class="section-desc">
+            Authentic photographs from Shiva Sai Enterprises showcasing our production machinery, foil processing equipment, seal cutting units, and finished packaging materials.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal">
+          <button type="button" class="filter-btn active" data-filter="all">All Photos (8)</button>
+          <button type="button" class="filter-btn" data-filter="machinery">Machinery (4)</button>
+          <button type="button" class="filter-btn" data-filter="materials">Products &amp; Materials (4)</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-card reveal" data-group="machinery">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/production-line-machine.jpg" alt="Production line machine" loading="lazy" data-fallback-label="production-line-machine.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">01</span>
+              <div>
+                <strong>Production Line Machine</strong>
+                <small>Manufacturing Facility</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="machinery">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/foil-processing-machine.jpg" alt="Foil processing machine" loading="lazy" data-fallback-label="foil-processing-machine.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">02</span>
+              <div>
+                <strong>Foil Processing Machine</strong>
+                <small>Aluminium Foil Unit</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="materials">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/seal-release-liner.jpg" alt="Seal release liner" loading="lazy" data-fallback-label="seal-release-liner.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">03</span>
+              <div>
+                <strong>Seal Release Liner</strong>
+                <small>Plain Seals Component</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="materials">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/plain-round-seal.jpg" alt="Plain round seal" loading="lazy" data-fallback-label="plain-round-seal.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">04</span>
+              <div>
+                <strong>Plain Round Seal</strong>
+                <small>Plain Seals</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="materials">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/purewrap-foil-pack.jpg" alt="PureWrap foil pack" loading="lazy" data-fallback-label="purewrap-foil-pack.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">05</span>
+              <div>
+                <strong>PureWrap Foil Pack</strong>
+                <small>Aluminium Foils</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="machinery">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/material-roll-machine.jpg" alt="Material roll machine" loading="lazy" data-fallback-label="material-roll-machine.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">06</span>
+              <div>
+                <strong>Material Roll Machine</strong>
+                <small>Roll Handling &amp; Processing</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="materials">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/printed-round-seal.jpg" alt="Printed round seal" loading="lazy" data-fallback-label="printed-round-seal.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">07</span>
+              <div>
+                <strong>Printed Round Seal</strong>
+                <small>Printed Seals</small>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-group="machinery">
+            <div class="gallery-img-wrap">
+              <img src="assets/images/seal-cutting-machine.jpg" alt="Seal cutting machine" loading="lazy" data-fallback-label="seal-cutting-machine.jpg" />
+            </div>
+            <figcaption>
+              <span class="gallery-index">08</span>
+              <div>
+                <strong>Seal Cutting Machine</strong>
+                <small>Precision Cutting Unit</small>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MATERIAL CALCULATOR -->
+    <section id="calculator" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Planning Tool</p>
+          <h2>Material Area Calculator</h2>
+          <p class="section-desc">
+            Calculate the approximate total material surface area required for your packaging dimensions and quantity.
+          </p>
+        </div>
+
+        <div class="calc-layout reveal">
+          <form id="materialCalcForm" class="glass-card calc-form" novalidate>
+            <div class="form-group">
+              <label for="calcProductType">Product Type</label>
+              <select id="calcProductType" required>
+                <option value="Aluminium Foils">Aluminium Foils</option>
+                <option value="Printed Seals">Printed Seals</option>
+                <option value="Plain Seals">Plain Seals</option>
+                <option value="Inner Chocolate Wraps">Inner Chocolate Wraps</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="calcWidth">Width (cm)</label>
+                <input type="number" id="calcWidth" min="0.01" step="any" placeholder="e.g. 30" required />
+              </div>
+              <div class="form-group">
+                <label for="calcLength">Length (cm)</label>
+                <input type="number" id="calcLength" min="0.01" step="any" placeholder="e.g. 50" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="calcQuantity">Quantity (units)</label>
+              <input type="number" id="calcQuantity" min="1" step="1" placeholder="e.g. 1000" required />
+            </div>
+
+            <div class="calc-actions">
+              <button type="submit" class="btn btn-primary">Calculate Material Area</button>
+              <button type="button" class="btn btn-ghost" id="calcResetBtn">Reset</button>
+            </div>
+
+            <p class="calc-error" id="calcError" role="alert" aria-live="polite"></p>
+          </form>
+
+          <div class="glass-card calc-result-card">
+            <span class="result-label">Estimated Total Material Area</span>
+            <div class="result-value">
+              <span id="calcAreaValue">0.00</span>
+              <span class="result-unit">m&sup2;</span>
+            </div>
+
+            <div class="result-breakdown" id="calcBreakdown">
+              <div class="breakdown-row">
+                <span>Product Type</span>
+                <strong id="resProductType">&mdash;</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Single Unit Area</span>
+                <strong id="resUnitArea">0.0000 m&sup2;</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Formula Applied</span>
+                <strong>(W &times; L &times; Qty) &divide; 10,000</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Pricing</span>
+                <strong>Price: Quotation Required</strong>
+              </div>
+            </div>
+
+            <p class="disclaimer-box">
+              <strong>Note:</strong> This is a dimensional estimate, not a guaranteed production-yield calculation.
+              Contact Shiva Sai Enterprises for an official quotation.
+            </p>
+
+            <button type="button" class="btn btn-secondary full-width" id="sendCalcWhatsAppBtn" disabled>
+              Share Estimate on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SHOPPING CART / QUOTATION REQUEST -->
+    <section id="cart" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Quotation Builder</p>
+          <h2>Shopping Cart &amp; Quotation Request</h2>
+          <p class="section-desc">
+            Review your selected packaging products, adjust quantities, and submit a consolidated quotation enquiry directly via WhatsApp.
+          </p>
+        </div>
+
+        <div class="cart-layout reveal">
+          <div class="glass-card cart-items-panel">
+            <div class="panel-header">
+              <h3>Selected Products</h3>
+              <span class="cart-summary-pill" id="cartTotalQtyBadge">0 Total Units</span>
+            </div>
+
+            <div id="cartItemsContainer" class="cart-items-list">
+              <!-- Populated by js/shopping-cart.js -->
+            </div>
+
+            <div class="cart-footer-bar">
+              <div>
+                <span class="muted">Pricing Basis</span>
+                <strong>Price: Quotation Required</strong>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="clearCartBtn">Clear Cart</button>
+            </div>
+          </div>
+
+          <form id="cartEnquiryForm" class="glass-card cart-checkout-panel" novalidate>
+            <h3>Submit Consolidated Quotation</h3>
+            <p class="muted small-text">
+              Your selected products and quantities will be formatted automatically into a WhatsApp message to Shiva Sai Enterprises.
+            </p>
+
+            <div class="form-group">
+              <label for="cartCustomerName">Customer Name *</label>
+              <input type="text" id="cartCustomerName" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cartCustomerPhone">Customer Phone Number *</label>
+              <input type="tel" id="cartCustomerPhone" placeholder="e.g. 98765 43210" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cartAdditionalReq">Additional Requirements</label>
+              <textarea id="cartAdditionalReq" rows="4" placeholder="Mention preferred dimensions, printing details, delivery timeline, or custom specifications..."></textarea>
+            </div>
+
+            <p class="calc-error" id="cartFormError" role="alert" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-whatsapp full-width">
+              Send Cart Quotation via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ABOUT SHIVA SAI ENTERPRISES -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="eyebrow">About Us</p>
+            <h2>Shiva Sai Enterprises</h2>
+            <p class="lead">
+              An Innovative Packaging Unit dedicated to manufacturing reliable foil and seal packaging solutions.
+            </p>
+            <p>
+              Our facility combines dedicated production line machinery, foil processing units, material roll equipment,
+              and precision seal cutting machines to deliver consistent packaging materials across four core lines:
+              Aluminium Foils, Printed Seals, Plain Seals, and Inner Chocolate Wraps.
+            </p>
+            <p>
+              Every enquiry is handled directly by our team to ensure accurate specifications and tailored quotations
+              without automated guesswork.
+            </p>
+          </div>
+
+          <div class="about-pillars reveal">
+            <div class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h3>Dedicated Machinery</h3>
+              <p>In-house production line, foil processing, material rolling, and seal cutting machinery.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h3>Focused Product Range</h3>
+              <p>Specialized exclusively in Aluminium Foils, Printed Seals, Plain Seals, and Inner Chocolate Wraps.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h3>Direct Quotations</h3>
+              <p>Transparent, requirement-based pricing handled directly via phone and WhatsApp enquiry.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT & WHATSAPP ENQUIRY -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Contact &amp; WhatsApp Enquiry</h2>
+          <p class="section-desc">
+            Reach Shiva Sai Enterprises directly by phone or WhatsApp, or submit a quick quotation request below.
+          </p>
+        </div>
+
+        <div class="contact-layout reveal">
+          <div class="glass-card contact-info-card">
+            <h3>Direct Contact</h3>
+            <p class="muted">
+              Speak directly with our team for custom packaging enquiries, product availability, and quotations.
+            </p>
+
+            <div class="contact-detail">
+              <span class="detail-label">Business Name</span>
+              <strong>Shiva Sai Enterprises &mdash; Innovative Packaging Unit</strong>
+            </div>
+
+            <div class="contact-detail">
+              <span class="detail-label">Phone / WhatsApp</span>
+              <a href="tel:+919010225000" class="contact-link">+91 90102 25000</a>
+            </div>
+
+            <div class="contact-buttons">
+              <a href="https://wa.me/919010225000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp full-width">
+                Chat on WhatsApp (90102 25000)
+              </a>
+              <a href="tel:+919010225000" class="btn btn-secondary full-width">
+                Call 90102 25000
+              </a>
+            </div>
+          </div>
+
+          <form id="directEnquiryForm" class="glass-card contact-form" novalidate>
+            <h3>Quick Quotation Form</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="enquiryName">Customer Name *</label>
+                <input type="text" id="enquiryName" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="enquiryPhone">Customer Phone Number *</label>
+                <input type="tel" id="enquiryPhone" placeholder="Your phone number" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="enquiryProduct">Selected Product *</label>
+                <select id="enquiryProduct" required>
+                  <option value="Aluminium Foils (PureWrap / Foil Products)">Aluminium Foils (PureWrap / Foil Products)</option>
+                  <option value="Printed Seals (Circular / Custom Printed)">Printed Seals (Circular / Custom Printed)</option>
+                  <option value="Plain Seals (Circular Seals / Release Liner)">Plain Seals (Circular Seals / Release Liner)</option>
+                  <option value="Inner Chocolate Wraps">Inner Chocolate Wraps</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="enquiryQuantity">Product Quantity *</label>
+                <input type="number" id="enquiryQuantity" min="1" value="1" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="enquiryNotes">Additional Requirements</label>
+              <textarea id="enquiryNotes" rows="4" placeholder="Share dimensions, roll length, seal requirements, or any other details..."></textarea>
+            </div>
+
+            <p class="calc-error" id="directFormError" role="alert" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary full-width">
+              Submit Quotation via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Shiva Sai Enterprises</strong>
+        <p class="muted">Innovative Packaging Unit &bull; Aluminium Foils &bull; Printed Seals &bull; Plain Seals &bull; Inner Chocolate Wraps</p>
+      </div>
+      <div class="footer-links">
+        <a href="#products">Products</a>
+        <a href="#manufacturing">Manufacturing</a>
+        <a href="#calculator">Calculator</a>
+        <a href="https://wa.me/919010225000" target="_blank" rel="noopener noreferrer">WhatsApp: 90102 25000</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-over Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Quotation Cart Drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Quotation Cart</h3>
+      <button type="button" class="icon-close" id="closeCartDrawerBtn" aria-label="Close Cart">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerCartItems">
+      <!-- Populated by js/shopping-cart.js -->
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-total">
+        <span>Total Items</span>
+        <strong id="drawerTotalQty">0</strong>
+      </div>
+      <p class="muted small-text">Price: Quotation Required</p>
+      <a href="#cart" class="btn btn-primary full-width" id="proceedToQuotationBtn">Proceed to Quotation Form</a>
+    </div>
+  </aside>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Preview">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <!-- Modular App Scripts -->
+  <script src="js/shopping-cart.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/3d-products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

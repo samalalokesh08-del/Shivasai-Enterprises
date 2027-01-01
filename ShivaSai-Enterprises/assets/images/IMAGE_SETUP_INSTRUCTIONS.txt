@@ -1,0 +1,12 @@
+Place your 8 original Shiva Sai Enterprises photographs in this folder (`assets/images/`) with the exact filenames below:
+
+1. production-line-machine.jpg
+2. foil-processing-machine.jpg
+3. seal-release-liner.jpg
+4. plain-round-seal.jpg
+5. purewrap-foil-pack.jpg
+6. material-roll-machine.jpg
+7. printed-round-seal.jpg
+8. seal-cutting-machine.jpg
+
+Once placed here, open index.html in a browser or deploy to GitHub + Vercel — all product cards and the Manufacturing Gallery will load your authentic photographs automatically.
